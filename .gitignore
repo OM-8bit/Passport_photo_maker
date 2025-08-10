@@ -23,3 +23,35 @@ config.ini
 build/
 dist/
 *.egg-info/
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+venv/
+.venv/
+env/
+
+# VSCode & IDE files
+.vscode/
+.idea/
+*.sublime*
+.DS_Store
+
+# System/OS files
+Thumbs.db
+.DS_Store
+
+# Build/output folders
+build/
+dist/
+*.egg-info/
+
+# Node.js and React
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
