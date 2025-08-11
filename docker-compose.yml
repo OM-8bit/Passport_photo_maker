@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    container_name: passport-backend
+    ports:
+      - "8001:8001"
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: passport-frontend
+    ports:
+      - "3000:80"        # React will be served by Nginx on port 80 inside container
+    restart: unless-stopped
+    depends_on:
+      - backend
